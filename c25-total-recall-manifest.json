@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/yesquid-pro",
+  "stack": [
+    ".json(9)",
+    ".html(5)",
+    ".yml(4)",
+    ".svg(4)"
+  ],
+  "what_it_does": "Part of Constellation25 ecosystem.",
+  "file_count": 33,
+  "gh_pages_url": "https://faceprintpay.github.io/yesquid-pro/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/yesquidpro/README.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085003/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085004/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085005/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085008/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085010/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085017/01_yesquid_pro_coding_standards.md",
+    "recovered://ALL-FILES/internal_storage/Download/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/yesquidpro/README.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/faceprintpay/current/artifacts/chat_20251211_230247/01_yesquid_pro_coding_standards.md"
+  ],
+  "synced_at": "2026-12-21T21:26:08.496370"
+}
